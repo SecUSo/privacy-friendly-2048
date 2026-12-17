@@ -1,0 +1,26 @@
+Aplikacja Privacy Friendly 2048 na Androida to ekscytująca gra logiczna. Gra jest uznawana za wygraną, jeśli uda Ci się osiągnąć liczbę 2048, łącząc ze sobą te same liczby.
+
+Aplikacja posiada również funkcję statystyk. Umożliwia ona uzyskanie informacji na przykład o wymaganej liczbie przesunięć i najwyższej uzyskanej liczbie punktów.
+
+Privacy Friendly 2048 oferuje cztery różne tryby gry:
+
+klasyczny: 4x4
+duży: 5x5
+większy: 6x6
+ogromny: 7x7
+
+Generator w tle losowo wyświetla jedną liczbę na rundę (2 lub 4). Za pomocą tych liczb można stopniowo osiągnąć liczbę 2048, a nawet wyższe potęgi dwójki. Aby uzyskać pomoc i wskazówki, odwiedź tę stronę internetową.
+
+Ta aplikacja oferuje również możliwość zapisania gry w odpowiednim trybie, co pozwala na zapisanie maksymalnie czterech gier. W aplikacji zaimplementowano również funkcję cofania ruchu. Dodatkowo, podsumowanie ich wydajności w różnych trybach można znaleźć w funkcji statystyk.
+
+Nasza aplikacja Privacy Friendly różni się od innych podobnych aplikacji dwoma aspektami:
+
+1. Brak uprawnień:
+Aplikacja Privacy Friendly 2048 nie używa żadnych uprawnień.
+2. Brak reklam:
+Wiele innych darmowych aplikacji w sklepie Google Play wyświetla irytujące reklamy, które dodatkowo skracają czas pracy baterii.
+
+Skontaktuj się z nami za pośrednictwem:
+Bluesky - @secusoresearch.bsky.social https://bsky.app/profile/secusoresearch.bsky.social
+Mastodon - @SECUSO_Research@bawü.social https://xn--baw-joa.social/@SECUSO_Research/
+Oferty pracy - https://secuso.aifb.kit.edu/english/Job_Offers.php
