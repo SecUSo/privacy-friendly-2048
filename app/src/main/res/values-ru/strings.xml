@@ -31,7 +31,6 @@
     <string name="new_Game_Button">Новая игра</string>
     <string name="continue_Game_Button">Продолжить игру</string>
     <string name="Yes_Message">Да</string>
-    <string name="Titel_V_Message">Победа</string>
     <string name="Titel_L_Message">Достигнутый счёт: %1$d</string>
     <string name="Record_Button">Рекорд</string>
     <string name="next">Далее</string>
@@ -74,7 +73,6 @@
     <string name="settings_display">Блокировка экрана</string>
     <string name="settings_color_system">Системная</string>
     <string name="settings_color_scheme_default">По умолчанию</string>
-    <string name="Winning_Message">Вы выиграли! Хотите продолжить игру?</string>
     <string name="swipe_left">Сдвиг влево</string>
     <string name="Tutorial_Titel">Привет!</string>
     <string name="skip">Пропустить</string>

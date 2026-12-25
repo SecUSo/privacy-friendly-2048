@@ -19,10 +19,8 @@
     <string name="settings_color_dark">Karanlık</string>
     <string name="settings_name">Ayarlar</string>
     <string name="Points_Button">Puan</string>
-    <string name="Winning_Message">Kazandın. Devam etmek ister misiniz?</string>
     <string name="Yes_Message">Evet</string>
     <string name="No_Message">Hayır</string>
-    <string name="Titel_V_Message">Zafer</string>
     <string name="new_Game_Button">Yeni Oyuna Başla</string>
     <string name="continue_Game_Button">Oyuna Devam Et</string>
     <string name="Tutorial_Titel">Hoş geldiniz!</string>

@@ -36,4 +36,8 @@
     <attr name="button16384Text" format="color"/>
     <attr name="button32768" format="color"/>
     <attr name="button32768Text" format="color"/>
+    <attr name="button65536" format="color"/>
+    <attr name="button65536Text" format="color"/>
+    <attr name="button131072" format="color"/>
+    <attr name="button131072Text" format="color"/>
 </resources>

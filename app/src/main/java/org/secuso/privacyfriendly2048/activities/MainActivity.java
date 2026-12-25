@@ -24,7 +24,6 @@ import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.os.Build;
 import android.os.Bundle;
-import android.preference.PreferenceManager;
 import android.text.Html;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -43,10 +42,9 @@ import androidx.core.content.ContextCompat;
 import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
 
-import com.bumptech.glide.Glide;
-
 import org.secuso.privacyfriendly2048.R;
 import org.secuso.privacyfriendly2048.activities.helper.BaseActivity;
+import org.secuso.privacyfriendly2048.helpers.ColorSchemes;
 import org.secuso.privacyfriendly2048.helpers.FirstLaunchManager;
 
 import java.io.File;
@@ -317,31 +315,19 @@ public class MainActivity extends BaseActivity {
             switch (position) {
                 case 0:
                     imageView = (ImageView) findViewById(R.id.main_menu_img1);
-                    if (PreferenceManager.getDefaultSharedPreferences(MainActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(MainActivity.this).load(R.drawable.layout4x4_s).into(imageView);
-                    else
-                        Glide.with(MainActivity.this).load(R.drawable.layout4x4_o).into(imageView);
+                    ColorSchemes.loadBoardPreview(MainActivity.this, imageView, 4);
                     break;
                 case 1:
                     imageView = (ImageView) findViewById(R.id.main_menu_img2);
-                    if (PreferenceManager.getDefaultSharedPreferences(MainActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(MainActivity.this).load(R.drawable.layout5x5_s).into(imageView);
-                    else
-                        Glide.with(MainActivity.this).load(R.drawable.layout5x5_o).into(imageView);
+                    ColorSchemes.loadBoardPreview(MainActivity.this, imageView, 5);
                     break;
                 case 2:
                     imageView = (ImageView) findViewById(R.id.main_menu_img3);
-                    if (PreferenceManager.getDefaultSharedPreferences(MainActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(MainActivity.this).load(R.drawable.layout6x6_s).into(imageView);
-                    else
-                        Glide.with(MainActivity.this).load(R.drawable.layout6x6_o).into(imageView);
+                    ColorSchemes.loadBoardPreview(MainActivity.this, imageView, 6);
                     break;
                 case 3:
                     imageView = (ImageView) findViewById(R.id.main_menu_img4);
-                    if (PreferenceManager.getDefaultSharedPreferences(MainActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(MainActivity.this).load(R.drawable.layout7x7_s).into(imageView);
-                    else
-                        Glide.with(MainActivity.this).load(R.drawable.layout7x7_o).into(imageView);
+                    ColorSchemes.loadBoardPreview(MainActivity.this, imageView, 7);
                     break;
             }
             return view;

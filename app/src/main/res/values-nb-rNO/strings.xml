@@ -8,7 +8,6 @@
     <string name="help_color_answer">I kapittelet for oppsett finnes det et alternativ for endring mellom spillets to fargepaletter.</string>
     <string name="help_whatis">Hva er Personvernsvennlig 2048\?</string>
     <string name="Yes_Message">Ja</string>
-    <string name="Winning_Message">Du seiret. Fortsett\?</string>
     <string name="action_about">Om</string>
     <string name="Points_Button">Poeng</string>
     <string name="help_play_add_answer">Hvis to like tall dyttes inn i hverandre, kombineres de til neste kombinerte sum derav.</string>
@@ -30,7 +29,6 @@
     <string name="settings_color">Velg fargedrakt</string>
     <string name="Titel_L_Message">Oppnådd poengsum: %1$d</string>
     <string name="navigation_drawer_open">Åpne navigasjonsmeny</string>
-    <string name="Titel_V_Message">Seier</string>
     <string name="Tutorial_Titel_Add">Hvordan kombinere tall.</string>
     <string name="action_tutorial">Veiledning</string>
     <string name="help_play_how_answer">Dra på skjermen med fingeren i retningen du ønsker å flytte tallet.</string>

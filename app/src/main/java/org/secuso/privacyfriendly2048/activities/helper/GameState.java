@@ -29,12 +29,19 @@ import java.io.Serializable;
  * @version 20180807
  */
 public class GameState implements Serializable {
+    // Fixed to the UID of the pre-undo-history class so older save files still load
+    private static final long serialVersionUID = 4417047672509562656L;
+
     public int n = 4;
     public int[] numbers;
     public int[] last_numbers;
     public int points = 0;
     public int last_points = 0;
     public boolean undo = false;
+    // null when loaded from a save file written before multi-step undo
+    public MoveHistory history = new MoveHistory();
+    // the player already knows that this game is won
+    public boolean won = false;
 
     public GameState(int size) {
         numbers = new int[size * size];
@@ -83,6 +90,18 @@ public class GameState implements Serializable {
             for (int j = 0; j < e2[i].length; j++) {
 
                 last_numbers[c++] = e2[i][j].number;
+            }
+        }
+    }
+
+    /**
+     * Makes sure the undo history exists, migrating the single undo step of older save files.
+     */
+    public void ensureHistory() {
+        if (history == null) {
+            history = new MoveHistory();
+            if (undo && last_numbers != null) {
+                history.push(last_numbers, last_points, MoveHistory.UNKNOWN);
             }
         }
     }

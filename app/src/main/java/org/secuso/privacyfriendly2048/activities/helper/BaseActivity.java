@@ -42,6 +42,7 @@ import org.secuso.privacyfriendly2048.R;
 import org.secuso.privacyfriendly2048.activities.AboutActivity;
 import org.secuso.privacyfriendly2048.activities.HelpActivity;
 import org.secuso.privacyfriendly2048.activities.MainActivity;
+import org.secuso.privacyfriendly2048.activities.SavedGamesActivity;
 import org.secuso.privacyfriendly2048.activities.SettingsActivity;
 import org.secuso.privacyfriendly2048.activities.StatsActivity;
 import org.secuso.privacyfriendly2048.activities.TutorialActivity;
@@ -174,6 +175,10 @@ public abstract class BaseActivity extends AppCompatActivity implements OnNaviga
                 intent = new Intent(this, MainActivity.class);
                 intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
                 startActivity(intent);
+                break;
+            case R.id.nav_saved_games:
+                intent = new Intent(this, SavedGamesActivity.class);
+                createBackStack(intent);
                 break;
             case R.id.nav_tutorial:
                 intent = new Intent(this, TutorialActivity.class);

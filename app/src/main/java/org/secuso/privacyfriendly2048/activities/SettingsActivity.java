@@ -37,6 +37,11 @@ import androidx.appcompat.app.AppCompatDelegate;
 
 import org.secuso.privacyfriendly2048.R;
 import org.secuso.privacyfriendly2048.activities.helper.BaseActivity;
+import org.secuso.privacyfriendly2048.helpers.ColorSchemes;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 
 /**
@@ -213,6 +218,27 @@ public class SettingsActivity extends BaseActivity implements SharedPreferences.
             // guidelines.
             //bindPreferenceSummaryToValue(findPreference("example_text"));
             //bindPreferenceSummaryToValue(findPreference("example_list"));
+
+            findPreference("custom_color_schemes_screen").setOnPreferenceClickListener(preference -> {
+                startActivity(new Intent(getActivity(), ColorSchemesActivity.class));
+                return true;
+            });
+        }
+
+        @Override
+        public void onResume() {
+            super.onResume();
+            // the custom schemes may have changed since the list was shown
+            ListPreference schemes = (ListPreference) findPreference(ColorSchemes.PREF_SELECTED);
+            List<CharSequence> names = new ArrayList<>(Arrays.asList(getResources().getTextArray(R.array.color_list)));
+            List<CharSequence> ids = new ArrayList<>(Arrays.asList(getResources().getTextArray(R.array.color_list_values)));
+            for (ColorSchemes.Scheme scheme : ColorSchemes.getCustomSchemes(getActivity())) {
+                names.add(scheme.name);
+                ids.add(scheme.id);
+            }
+            schemes.setEntries(names.toArray(new CharSequence[0]));
+            schemes.setEntryValues(ids.toArray(new CharSequence[0]));
+            schemes.setValue(schemes.getSharedPreferences().getString(ColorSchemes.PREF_SELECTED, ColorSchemes.DEFAULT_ID));
         }
 
         @Override

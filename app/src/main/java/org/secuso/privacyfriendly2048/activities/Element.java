@@ -19,9 +19,6 @@
 
 package org.secuso.privacyfriendly2048.activities;
 
-import static org.secuso.privacyfriendly2048.helpers.ThemeResolverKt.GetColorInt;
-import static org.secuso.privacyfriendly2048.helpers.ThemeResolverKt.GetColorRes;
-
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.graphics.drawable.ColorDrawable;
@@ -32,6 +29,7 @@ import android.util.TypedValue;
 import android.view.View;
 
 import org.secuso.privacyfriendly2048.R;
+import org.secuso.privacyfriendly2048.helpers.ColorSchemes;
 
 /**
  * This class extends the android.support.v7.widget.AppCompatButton class and represents a box on the game field.
@@ -62,7 +60,7 @@ public class Element extends androidx.appcompat.widget.AppCompatButton {
         context = c;
         setAllCaps(false);
         setBackgroundResource(R.drawable.game_brick);
-        setColor(GetColorRes(context, R.attr.buttonEmpty));
+        setColor(ColorSchemes.getTileColor(context, 0));
         setMaxLines(1);
         setAutoSizeTextTypeUniformWithConfiguration(1,
                 100,
@@ -82,72 +80,8 @@ public class Element extends androidx.appcompat.widget.AppCompatButton {
                 setVisibility(View.VISIBLE);
         }
 
-        switch (number) {
-            case 0:
-                setColor(GetColorRes(context, R.attr.buttonEmpty));
-                setTextColor(GetColorInt(context, R.attr.buttonEmptyText));
-                break;
-            case 2:
-                setColor(GetColorRes(context, R.attr.button2));
-                setTextColor(GetColorInt(context, R.attr.button2Text));
-                break;
-            case 4:
-                setColor(GetColorRes(context, R.attr.button4));
-                setTextColor(GetColorInt(context, R.attr.button4Text));
-                break;
-            case 8:
-                setColor(GetColorRes(context, R.attr.button8));
-                setTextColor(GetColorInt(context, R.attr.button8Text));
-                break;
-            case 16:
-                setColor(GetColorRes(context, R.attr.button16));
-                setTextColor(GetColorInt(context, R.attr.button16Text));
-                break;
-            case 32:
-                setColor(GetColorRes(context, R.attr.button32));
-                setTextColor(GetColorInt(context, R.attr.button32Text));
-                break;
-            case 64:
-                setColor(GetColorRes(context, R.attr.button64));
-                setTextColor(GetColorInt(context, R.attr.button64Text));
-                break;
-            case 128:
-                setColor(GetColorRes(context, R.attr.button128));
-                setTextColor(GetColorInt(context, R.attr.button128Text));
-                break;
-            case 256:
-                setColor(GetColorRes(context, R.attr.button256));
-                setTextColor(GetColorInt(context, R.attr.button256Text));
-                break;
-            case 512:
-                setColor(GetColorRes(context, R.attr.button512));
-                setTextColor(GetColorInt(context, R.attr.button512Text));
-                break;
-            case 1024:
-                setColor(GetColorRes(context, R.attr.button1024));
-                setTextColor(GetColorInt(context, R.attr.button1024Text));
-                break;
-            case 2048:
-                setColor(GetColorRes(context, R.attr.button2048));
-                setTextColor(GetColorInt(context, R.attr.button2048Text));
-                break;
-            case 4096:
-                setColor(GetColorRes(context, R.attr.button4096));
-                setTextColor(GetColorInt(context, R.attr.button4096Text));
-                break;
-            case 8192:
-                setColor(GetColorRes(context, R.attr.button8192));
-                setTextColor(GetColorInt(context, R.attr.button8192Text));
-                break;
-            case 16384:
-                setColor(GetColorRes(context, R.attr.button16384));
-                setTextColor(GetColorInt(context, R.attr.button16384Text));
-                break;
-            case 32768:
-                setColor(GetColorRes(context, R.attr.button32768));
-                setTextColor(GetColorInt(context, R.attr.button32768Text));
-                break;
-        }
+        setColor(ColorSchemes.getTileColor(context, number));
+        setTextColor(ColorSchemes.getTextColor(context, number));
     }
 
     private void setColor(int c) {

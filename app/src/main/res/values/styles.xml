@@ -61,6 +61,10 @@
         <item name="button16384Text">@color/white</item>
         <item name="button32768">@color/button32768</item>
         <item name="button32768Text">@color/white</item>
+        <item name="button65536">@color/button65536</item>
+        <item name="button65536Text">@color/white</item>
+        <item name="button131072">@color/button131072</item>
+        <item name="button131072Text">@color/white</item>
 
     </style>
 
@@ -98,6 +102,10 @@
         <item name="button16384Text">@color/white</item>
         <item name="button32768">@color/button32768_2</item>
         <item name="button32768Text">@color/white</item>
+        <item name="button65536">@color/button65536_2</item>
+        <item name="button65536Text">@color/white</item>
+        <item name="button131072">@color/button131072_2</item>
+        <item name="button131072Text">@color/white</item>
     </style>
 
 </resources>

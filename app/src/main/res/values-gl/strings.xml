@@ -48,10 +48,8 @@
     <string name="continue_Game_Button">Continuar a partida</string>
     <string name="Record_Button">Récord</string>
     <string name="Points_Button">Puntos</string>
-    <string name="Winning_Message">Gañaches. Queres continuar?</string>
     <string name="Yes_Message">Si</string>
     <string name="No_Message">Non</string>
-    <string name="Titel_V_Message">Victoria</string>
     <string name="Titel_L_Message">Puntuación acadada: %1$d</string>
     <string name="Lost_Message">Non podes seguir movendo. Acadaches a puntuación: %1$d. Queres comezar unha nova partida?</string>
     <string name="next">Seguinte</string>

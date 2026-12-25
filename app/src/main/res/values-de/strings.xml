@@ -71,10 +71,8 @@
     <string name="continue_Game_Button">Spiel fortsetzten</string>
     <string name="Record_Button">Rekord</string>
     <string name="Points_Button">Punkte</string>
-    <string name="Winning_Message">Sie haben gewonnen, wollen Sie weiter spielen?</string>
     <string name="Yes_Message">Ja</string>
     <string name="No_Message">Nein</string>
-    <string name="Titel_V_Message">Gewonnen</string>
     <string name="Titel_L_Message">Erreichte Punktzahl: %1$d</string>
     <string name="Lost_Message">Es sind keine weiteren Züge mehr möglich. Ihre erreichte Punktzahl war: %1$d. Wollen Sie ein neues Spiel starten?</string>
     <!-- ###STATISTICS### -->

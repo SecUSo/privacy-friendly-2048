@@ -75,6 +75,8 @@ class BackupRestorer : IBackupRestorer {
                 "switch_preference_1",
                 "pref_animationActivated" -> preferences.putBoolean(name, reader.nextBoolean())
 
+                "currentTheme",
+                "custom_color_schemes",
                 "pref_color" -> preferences.putString(name, reader.nextString())
                 "FirstLaunchManager.PREF_PICKER_SECONDS",
                 "FirstLaunchManager.PREF_PICKER_MINUTES",

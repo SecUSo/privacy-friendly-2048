@@ -25,6 +25,8 @@
     <color name="button8192">#C8E6FF</color>
     <color name="button16384">#96B4FF</color>
     <color name="button32768">#6482FF</color>
+    <color name="button65536">#3C50DC</color>
+    <color name="button131072">#1E1E96</color>
 
     <!-- own definded colors 2 -->
     <color name="button_empty_2">#A8A8A8</color>
@@ -43,6 +45,8 @@
     <color name="button8192_2">#E74D52</color>
     <color name="button16384_2">#DE413A</color>
     <color name="button32768_2">#73B2D6</color>
+    <color name="button65536_2">#4A8FC0</color>
+    <color name="button131072_2">#2A6496</color>
 
 
     <!-- dots inactive colors -->

@@ -18,15 +18,17 @@
     <string name="help_whatis">What is Privacy Friendly App 2048?</string>
     <string name="help_whatis_answer">The Privacy Friendly App 2048 is a privacy friendly version of the well-known original game 2048. It has the same functions without using data from the user.</string>
     <string name="help_color">How can I change the color spectre of the game?</string>
-    <string name="help_color_answer">In the chapter configurations there is an option to change between two color spectre for the game.</string>
+    <string name="help_color_answer">In the settings you can choose between two color schemes, or create your own custom color schemes.</string>
     <string name="help_play">What is the goal of this game?</string>
-    <string name="help_play_answer">The goal of this game to get the number 2048. With combining numbers with the same value you can reach higher and higher numbers. You can find an extensive explanation under the topic tutorial.</string>
+    <string name="help_play_answer">The goal of this game is to get the number 2048 and higher. By combining numbers with the same value you can reach higher and higher numbers. The game is won when all numbers from 4 to 131072 are on the board at the same time. You can find an extensive explanation under the topic tutorial.</string>
     <string name="help_play_how">How do I move the numbers?</string>
     <string name="help_play_how_answer">Swipe the display with your finger in the direction in which you want the numbers to move. </string>
     <string name="help_play_add">How do I reach higher numbers?</string>
     <string name="help_play_add_answer">If two equal numbers are pushed into each other, they add up to the next higher power of two.</string>
     <string name="help_undo">Is it possible to undo steps?</string>
-    <string name="help_undo_answer">The app gives you the option to undo your last step in the game. You have to click on the button with the arrow against clockwise direction.</string>
+    <string name="help_undo_answer">The app gives you the option to undo up to your last 10 steps in the game. Click the button with the counterclockwise arrow once for each step you want to undo. You can also undo after you have lost. If you repeat a move after undoing it, a different number or position is chosen for the new number.</string>
+    <string name="help_save">Can I save a game?</string>
+    <string name="help_save_answer">Open the menu at the top right of the game to save the current game under a name or to load a saved game. All saved games are listed under Saved Games in the main menu.</string>
     <string name="help_tip">How to beat the game?</string>
     <string name="help_tip_answer">There are a few strategies to win this game. On YouTube you can find a lot of videos which are covering this topic.</string>
     <string name="help_privacy">What makes the app privacy friendly?</string>
@@ -57,15 +59,52 @@
     <string name="settings_color_dark">Dark</string>
     <string name="settings_color_scheme_default">Default</string>
     <string name="settings_color_scheme_original">Original</string>
+
+    <string name="color_schemes">Custom Color Schemes</string>
+    <string name="color_schemes_summary">Create and edit your own color schemes</string>
+    <string name="color_schemes_empty">You have not created a color scheme yet. A new color scheme starts with the colors you currently use.</string>
+    <string name="color_scheme_new">New Color Scheme</string>
+    <string name="color_scheme_default_name">Custom %1$d</string>
+    <string name="color_scheme_name">Name</string>
+    <string name="color_scheme_edit">Edit Color Scheme</string>
+    <string name="color_scheme_hint">Tap a tile to change its color.</string>
+    <string name="color_empty_cell">Empty</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_brightness">Brightness</string>
+    <string name="color_hex">Color code</string>
+    <string name="color_hex_error">Enter 6 digits (0–9, A–F)</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Delete \u201C%1$s\u201D?</string>
+
+    <!-- ###SAVED GAMES### -->
+    <string name="saved_games">Saved Games</string>
+    <string name="saved_games_empty">There are no saved games. To save one, open the menu at the top right of a running game.</string>
+    <string name="saved_game_details">%1$d×%1$d, %2$d points, %3$s</string>
+    <string name="save_game">Save Game</string>
+    <string name="save_game_name">Name</string>
+    <string name="save_game_default_name">Game %1$d</string>
+    <string name="save_game_done">Game saved</string>
+    <string name="save_game_failed">The game could not be saved</string>
+    <string name="save">Save</string>
+    <string name="load_game">Load Game</string>
+    <string name="load_game_question">Your current %1$d×%1$d game will be replaced. Load this game?</string>
+    <string name="load_game_failed">The game could not be loaded</string>
+    <string name="load">Load</string>
+
     <!-- ### CHOOSE DIALOG ### -->
     <string name="new_Game_Button">Start New Game</string>
     <string name="continue_Game_Button">Continue Game</string>
     <string name="Record_Button">Record</string>
     <string name="Points_Button">Points</string>
-    <string name="Winning_Message">You won. Would you like to continue?</string>
+    <string name="complete_title">You win!</string>
+    <string name="complete_message_new_game">All numbers from 4 to 131072 are on the board. Your score is %1$d. Would you like to start a new game?</string>
+    <string name="complete_message_continue">All numbers from 4 to 131072 are on the board. Your score is %1$d. Would you like to continue?</string>
+    <string name="restart_title">Restart game?</string>
+    <string name="restart_message">Your current game will be lost.</string>
+    <string name="restart_confirm">Restart</string>
     <string name="Yes_Message">Yes</string>
     <string name="No_Message">No</string>
-    <string name="Titel_V_Message">Victory</string>
     <string name="Titel_L_Message">Achieved Score: %1$d</string>
     <string name="Lost_Message">No more moves are possible. Your achieved score was: %1$d. Would you like to start a new game?</string>
     <!-- ###TUTORIAL### -->

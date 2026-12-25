@@ -62,6 +62,7 @@ public class HelpActivity extends BaseActivity {
         expandableListDetail.put(getString(R.string.help_play_add), Collections.singletonList(getString(R.string.help_play_add_answer)));
         expandableListDetail.put(getString(R.string.help_tip), Collections.singletonList(getString(R.string.help_tip_answer)));
         expandableListDetail.put(getString(R.string.help_undo), Collections.singletonList(getString(R.string.help_undo_answer)));
+        expandableListDetail.put(getString(R.string.help_save), Collections.singletonList(getString(R.string.help_save_answer)));
         expandableListDetail.put(getString(R.string.help_color), Collections.singletonList(getString(R.string.help_color_answer)));
 
 

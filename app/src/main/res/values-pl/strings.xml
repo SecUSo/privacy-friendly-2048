@@ -36,7 +36,6 @@
     <string name="Points_Button">Punkty</string>
     <string name="Yes_Message">Tak</string>
     <string name="No_Message">Nie</string>
-    <string name="Titel_V_Message">Zwycięstwo</string>
     <string name="Lost_Message">Nie ma więcej ruchów. Twój wynik to: %1$d. Czy chcesz rozpocząć nową grę?</string>
     <string name="next">Dalej</string>
     <string name="skip">Pomiń</string>
@@ -59,7 +58,6 @@
     <string name="help_play_add_answer">Jeżeli dodamy do siebie dwie takie same liczby, ich suma będzie równa najbliższej wyższej potędze liczby dwa.</string>
     <string name="navigation_drawer_close">Zamknij szufladę nawigacji</string>
     <string name="help_whatis">Co to jest Aplikacja Przyjazna Prywatności 2048?</string>
-    <string name="Winning_Message">Wygrałeś. Czy chcesz kontynuować?</string>
     <string name="action_tutorial">Samouczek</string>
     <string name="help_whatis_answer">Aplikacja Przyjazna Prywatności 2048 to przyjazna dla prywatności wersja znanej oryginalnej gry 2048. Posiada te same funkcje, ale nie wykorzystuje danych użytkownika.</string>
     <string name="help_permission">Jakich uprawnień potrzebuje aplikacja?</string>

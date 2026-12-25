@@ -23,7 +23,6 @@ import android.content.Context;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
-import android.preference.PreferenceManager;
 import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuItem;
@@ -38,11 +37,11 @@ import androidx.fragment.app.FragmentStatePagerAdapter;
 import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
 
-import com.bumptech.glide.Glide;
 import com.google.android.material.tabs.TabLayout;
 
 import org.secuso.privacyfriendly2048.R;
 import org.secuso.privacyfriendly2048.activities.helper.BaseActivity;
+import org.secuso.privacyfriendly2048.helpers.ColorSchemes;
 import org.secuso.privacyfriendly2048.activities.helper.GameStatistics;
 
 import java.io.File;
@@ -203,10 +202,7 @@ public class StatsActivity extends BaseActivity {
                     tpm = findViewById(R.id.time_swipes1);
                     rekord = findViewById(R.id.highest_score1);
                     img = findViewById(R.id.stat_img1);
-                    if (PreferenceManager.getDefaultSharedPreferences(StatsActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(StatsActivity.this).load(R.drawable.layout4x4_s).into(img);
-                    else
-                        Glide.with(StatsActivity.this).load(R.drawable.layout4x4_o).into(img);
+                    ColorSchemes.loadBoardPreview(StatsActivity.this, img, 4);
                     break;
                 case 1:
                     highestNumber = findViewById(R.id.highest_number2);
@@ -220,10 +216,7 @@ public class StatsActivity extends BaseActivity {
                     tpm = findViewById(R.id.time_swipes2);
                     rekord = findViewById(R.id.highest_score2);
                     img = findViewById(R.id.stat_img2);
-                    if (PreferenceManager.getDefaultSharedPreferences(StatsActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(StatsActivity.this).load(R.drawable.layout5x5_s).into(img);
-                    else
-                        Glide.with(StatsActivity.this).load(R.drawable.layout5x5_o).into(img);
+                    ColorSchemes.loadBoardPreview(StatsActivity.this, img, 5);
                     break;
                 case 2:
                     highestNumber = findViewById(R.id.highest_number3);
@@ -237,10 +230,7 @@ public class StatsActivity extends BaseActivity {
                     tpm = findViewById(R.id.time_swipes3);
                     rekord = findViewById(R.id.highest_score3);
                     img = findViewById(R.id.stat_img3);
-                    if (PreferenceManager.getDefaultSharedPreferences(StatsActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(StatsActivity.this).load(R.drawable.layout6x6_s).into(img);
-                    else
-                        Glide.with(StatsActivity.this).load(R.drawable.layout6x6_o).into(img);
+                    ColorSchemes.loadBoardPreview(StatsActivity.this, img, 6);
                     break;
                 case 3:
                     highestNumber = findViewById(R.id.highest_number4);
@@ -254,10 +244,7 @@ public class StatsActivity extends BaseActivity {
                     tpm = findViewById(R.id.time_swipes4);
                     rekord = findViewById(R.id.highest_score4);
                     img = findViewById(R.id.stat_img4);
-                    if (PreferenceManager.getDefaultSharedPreferences(StatsActivity.this).getString("pref_color", "1").equals("1"))
-                        Glide.with(StatsActivity.this).load(R.drawable.layout7x7_s).into(img);
-                    else
-                        Glide.with(StatsActivity.this).load(R.drawable.layout7x7_o).into(img);
+                    ColorSchemes.loadBoardPreview(StatsActivity.this, img, 7);
                     break;
             }
             GameStatistics gameStatistics = readStatisticsFromFile(position + 4);

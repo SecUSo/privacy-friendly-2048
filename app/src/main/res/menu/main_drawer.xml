@@ -9,6 +9,10 @@
             android:icon="@drawable/ic_menu_home"
             android:title="@string/action_main" />
         <item
+            android:id="@+id/nav_saved_games"
+            android:icon="@drawable/ic_menu_save"
+            android:title="@string/saved_games" />
+        <item
             android:id="@+id/nav_tutorial"
             android:icon="@drawable/ic_menu_tutorial"
             android:title="@string/action_tutorial" />

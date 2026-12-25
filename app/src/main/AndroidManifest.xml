@@ -72,9 +72,35 @@
                 android:value="org.secuso.privacyfriendly2048.activities.MainActivity" />
         </activity>
         <activity
+            android:name=".activities.ColorSchemesActivity"
+            android:label="@string/color_schemes"
+            android:parentActivityName=".activities.SettingsActivity">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="org.secuso.privacyfriendly2048.activities.SettingsActivity" />
+        </activity>
+        <activity
+            android:name=".activities.ColorSchemeEditorActivity"
+            android:label="@string/color_scheme_edit"
+            android:parentActivityName=".activities.ColorSchemesActivity">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="org.secuso.privacyfriendly2048.activities.ColorSchemesActivity" />
+        </activity>
+        <activity
+            android:name=".activities.SavedGamesActivity"
+            android:label="@string/saved_games"
+            android:parentActivityName=".activities.MainActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="org.secuso.privacyfriendly2048.activities.MainActivity" />
+        </activity>
+        <activity
             android:exported="true"
             android:name=".activities.GameActivity"
             android:label="@string/title_activity_game"
+            android:windowSoftInputMode="adjustNothing"
             android:parentActivityName=".activities.MainActivity">
             <intent-filter>
                 <action android:name="com.samsung.android.support.REMOTE_ACTION" />
